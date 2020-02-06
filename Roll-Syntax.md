@@ -27,9 +27,10 @@ The valid prefixes are **?** and **,**
 
 For simplified style, it is assumed that you want a d20 die. If you don't want a d20, you need to use Traditional Style or the **troll** command for d10.
 
-* **?roll** - this rolls a number between 0 and 20 and prints it.
-* **?roll+1** - this rolls a number between 0 and 20, adds 1, then prints the total.
-* **?roll2+1** - this rolls a number between 0 and 20, twice, and adds 1 **to each of the two numbers**. This is equivalent to the traditional **?roll 1d20+1 1d20+1**. There is currently **no way** to roll more than one die and add the modifier to *just one of the die* using the simplified style. If you need this, try, for example, **?roll 1d20 1d20+1** in traditional style.
+* **?roll** - this rolls a number between 1 and 20 and prints it.
+* **?roll+1** - this rolls a number between 1 and 20, adds 1, then prints the total.
+* **?roll2** - this rolls *two* numbers between 1 and 20 and prints them separately. Feel free to substitute "2" with any number: 3, 17, etc.
+* **?roll2+1** - this rolls a number between 1 and 20, twice, and adds 1 **to each of the two numbers**. This is equivalent to the traditional **?roll 1d20+1 1d20+1**. There is currently **no way** to roll more than one die and add the modifier to *just one of the die* using the simplified style. If you need this, try, for example, **?roll 1d20 1d20+1** in traditional style.
 
 **Valid** syntactical variations to Simplified Style:
 

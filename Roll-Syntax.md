@@ -25,7 +25,7 @@ The valid prefixes are **?** and **,**
 
 ### Simplified Style
 
-For simplified style, it is assumed that you want a d20 die. If you don't want a d20, you need to use Traditional Style or the **troll** command for d10.
+For simplified style, it is assumed that you want a d20 die. If you don't want a d20, you need to use Traditional Style or the **ten** command for d10.
 
 * **?roll** - this rolls a number between 1 and 20 and prints it.
 * **?roll+1** - this rolls a number between 1 and 20, adds 1, then prints the total.
@@ -37,11 +37,11 @@ For simplified style, it is assumed that you want a d20 die. If you don't want a
 * Adding a space after "roll". So, **?roll +2** is the same thing as **?roll+2**.
 * Capital letters -- same as traditional style.
 
-## troll
+## ten
 
 ### Traditional Style
 
-For the Traditional Style, the **troll** command is identical to the **roll** command in every way.
+For the Traditional Style, the **ten** command is identical to the **roll** command in every way.
 
 ### Simplified Style
 
@@ -49,4 +49,4 @@ For simplified style, it is assumed that you want a d10 die. If you don't want a
 
 # Test Bot
 
-Sometimes I run a "test bot" for a limited period of time, while a new version of the bot is in beta testing. If I'm running a beta test and you have access to servers where my bot is running, the **prefix** to invoke the beta test bot is usually **==test**. So to roll you would need to type **==testroll 1d10** or similar.
+Sometimes I run a "test bot" for a limited period of time, while a new version of the bot is in beta testing. If I'm running a beta test and you have access to servers where my bot is running, the **prefix** to invoke the beta test bot is usually **(**. So to roll you would need to type **(roll 1d10** or similar.

@@ -47,6 +47,10 @@ For the Traditional Style, the **ten** command is identical to the **roll** comm
 
 For simplified style, it is assumed that you want a d10 die. If you don't want a d10, you need to use Traditional Style or the **roll** command for d20. The syntax is the same as the simplified roll command.
 
+# Spoilerific Rolls
+
+For rolls that have the result hidden with a Discord spoiler tag (you have to click the blacked out text to see the result), use either `?rollsp` or `?tensp`. The `sp` stands for "spoiler". The behavior of these commands is identical to `?roll` and `?ten` other than spoilering the result.
+
 # Test Bot
 
 Sometimes I run a "test bot" for a limited period of time, while a new version of the bot is in beta testing. If I'm running a beta test and you have access to servers where my bot is running, the **prefix** to invoke the beta test bot is usually **(**. So to roll you would need to type **(roll 1d10** or similar.
